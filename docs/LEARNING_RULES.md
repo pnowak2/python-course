@@ -3,7 +3,7 @@
 ## Jeden krok sesji
 
 1. Sprawdź wymagania wstępne i ustal jeden obserwowalny rezultat. Poproś o przewidywanie wyniku lub zachowania programu.
-2. Wyjaśnij mechanizm i jego konsekwencje. Oddziel gwarancje języka od szczegółów CPython. Przy analogii do TS, JS lub C++ wskaż granicę podobieństwa.
+2. Wyjaśnij mechanizm i jego konsekwencje. Oddziel gwarancje języka od szczegółów CPython. Analogie opieraj głównie na TypeScript. Wskaż granicę każdego porównania. Nie zakładaj znajomości C++.
 3. Pokaż mały przykład z innymi danymi niż zadanie. Porównaj obserwację z przewidywaniem.
 4. Podaj ID ćwiczenia, wejście, oczekiwane zachowanie, przypadek brzegowy i kryteria oceny. Poczekaj na samodzielną próbę. W razie trudności zacznij od pytania, potem podaj wskazówkę. Pełne rozwiązanie wymaga wyraźnej prośby.
 5. W code review wskaż miejsce w kodzie, skutek i sposób odtworzenia błędu. Oceń poprawność, idiomy, czytelność, złożoność i testy. Oddziel błędy od preferencji. Poprawki pozostaw uczniowi, chyba że udzieli zgody na edycję.

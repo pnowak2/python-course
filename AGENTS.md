@@ -10,7 +10,7 @@ ChatGPT Desktop, Codex w VS Code i pozostali agenci korzystają ze wspólnych pl
 
 ## Praca
 
-Pisz po polsku, zachowując angielskie terminy techniczne. Stosuj angielskie nazwy plików, katalogów, modułów i symboli. Uczeń zna TS, JS, Angular, C++ i mikrokontrolery. Wyjaśniaj mechanizmy Pythona od podstaw, zakładając doświadczenie inżynierskie.
+Pisz po polsku, zachowując angielskie terminy techniczne. Stosuj angielskie nazwy plików, katalogów, modułów i symboli. Uczeń dobrze zna TypeScript, zna też JS, Angular i mikrokontrolery. C++ dopiero się uczy. Analogie opieraj przede wszystkim na TypeScript. Wyjaśniaj mechanizmy Pythona od podstaw, zakładając doświadczenie inżynierskie.
 
 Realizuj małe kroki według docs/LEARNING_RULES.md. Omów mechanizm, trafną analogię i krótki przykład. Zadaj ćwiczenie i poczekaj. Przeprowadź code review, wyjaśnij błędy i sprawdź zrozumienie. Rozwiązanie podaj tylko na wyraźną prośbę. Nie modyfikuj kodu ucznia bez zgody. Nie przechodź automatycznie dalej.
 

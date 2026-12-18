@@ -1,10 +1,12 @@
 # Mapa wiedzy
 
 NOT_STARTED — brak próby. IN_PROGRESS — rozpoczęto pracę. UNDERSTOOD — uczeń samodzielnie wyjaśnił mechanizm. PRACTICED — zastosował go w ćwiczeniu po review. MASTERED — samodzielnie przeniósł wiedzę na nowy problem i potwierdził ją po przerwie. NEEDS_REVIEW — wykryto konkretną lukę. Sama lektura nie potwierdza umiejętności.
+W 00.01 status APPROVED oznacza zgodę na program i nie ocenia wiedzy.
+
 
 | ID | Zagadnienie | Status | Dowód i data |
 |---|---|---|---|
-| 00.01 | Uzgodnienie programu | IN_PROGRESS | Inicjalizacja 2026-12-18 |
+| 00.01 | Uzgodnienie programu | APPROVED | Inicjalizacja i akceptacja ucznia 2026-12-18 (D-006) |
 | 00.02 | Cykl sesji i rejestry | NOT_STARTED | — |
 | 00.03 | Odtworzenie stanu | NOT_STARTED | — |
 | 01.01 | Interpreter, PATH i wersje | NOT_STARTED | — |

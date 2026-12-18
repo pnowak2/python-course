@@ -1,6 +1,8 @@
-# Python Course — DRAFT
+# Python Course — APPROVED
 
-Program do zatwierdzenia przez ucznia. Kolejność 00–15. Moduł 99 jest dostępny na żądanie. Każda sekcja przedstawia propozycję, bez rozpoczęcia lekcji. Kryteria uzupełniają [zasady nauki](LEARNING_RULES.md).
+Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 jest dostępny na żądanie. Kryteria uzupełniają [zasady nauki](LEARNING_RULES.md).
+
+**Cel kursu** — samodzielnie czytać, pisać, testować i rozwijać kod w różnych projektach w Pythonie. Przykłady z elektroniki i embedded przeplatamy zadaniami z innych dziedzin. Sprawdzamy, czy uczeń potrafi zastosować poznany mechanizm w nowym kontekście.
 
 ## 00 — Course Management
 
@@ -124,7 +126,7 @@ Program do zatwierdzenia przez ucznia. Kolejność 00–15. Moduł 99 jest dost�
 - 07.03 — Reference counting, cykle i GC
 
 **Teoria** — Bytecode CPython może się zmieniać między wersjami. Obserwacja instrukcji wymaga podania wersji interpretera.  
-**Przykład** — odczyt property a dostęp do pola C++.  
+**Przykład** — odczyt `@property` w Pythonie i wywołanie gettera przy odczycie właściwości w TypeScript.\
 **Ćwiczenie EX-07.02-01** — porównaj dis dla dwóch sposobów odczytu atrybutu.  
 **Kryterium ukończenia** — raport podaje wersję i granice wniosków.  
 **Weryfikacja T-07.03-01** — Dlaczego usunięcie nazwy nie gwarantuje zwolnienia obiektu?  
