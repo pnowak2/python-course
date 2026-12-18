@@ -4,7 +4,7 @@ EX oznacza ćwiczenie, T test wiedzy. Po prefiksie występują numer podmodułu 
 
 | ID | Moduł | Status | Wynik |
 |---|---|---|---|
-| EX-00.02-01 | Course Management | PLANNED | — |
+| EX-00.02-01 | Course Management | PASSED | Próba 2 — poprawnie |
 | T-00.03-01 | Course Management | PLANNED | — |
 | EX-01.02-01 | Environment & Tooling | PLANNED | — |
 | T-01.03-01 | Environment & Tooling | PLANNED | — |
@@ -41,4 +41,12 @@ EX oznacza ćwiczenie, T test wiedzy. Po prefiksie występują numer podmodułu 
 
 ## Historia prób
 
-Brak prób. Zapisuj datę, ID, numer próby, ścieżkę do pracy lub odpowiedź, wynik, uwagi z review i dalszy krok.
+Zapisuj datę, ID, numer próby, ścieżkę do pracy lub odpowiedź, wynik, uwagi z review i dalszy krok.
+
+2026-12-18 — EX-00.02-01, próba 1 — NEEDS_REVISION. Uczeń poprawnie wskazał AGENTS.md i rolę EXERCISES.md. Przypisał ocenę opanowania zagadnień do PROGRESS.md. Do uzupełnienia kolejność odczytu, źródło oceny wiedzy i warunki wznowienia bez czatu. Powtórka na przykładzie parsera CSV.
+
+2026-12-19 — EX-00.02-01, próba 2 — PASSED. W scenariuszu z parserem CSV uczeń wskazał PROGRESS.md po AGENTS.md, odróżnił mapę wiedzy od stanu kursu i wyjaśnił rolę zapisów przy braku historii rozmowy. Doprecyzowanie — AGENTS.md jest w katalogu głównym. Dalej 00.03 po uzgodnieniu.
+
+### Pytania poboczne — moduł 99
+
+2026-12-19 — Kiedy używać `New Chat` w VS Code? Krótkie pytania można zadawać w bieżącym wątku. Dłuższy osobny temat warto otworzyć w nowym wątku w tym samym projekcie. Powrót do [00.03 — Odtworzenie stanu](PROGRESS.md).

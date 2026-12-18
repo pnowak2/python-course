@@ -7,7 +7,7 @@ W 00.01 status APPROVED oznacza zgodę na program i nie ocenia wiedzy.
 | ID | Zagadnienie | Status | Dowód i data |
 |---|---|---|---|
 | 00.01 | Uzgodnienie programu | APPROVED | Inicjalizacja i akceptacja ucznia 2026-12-18 (D-006) |
-| 00.02 | Cykl sesji i rejestry | NOT_STARTED | — |
+| 00.02 | Cykl sesji i rejestry | PRACTICED | 2026-12-19 EX-00.02-01, próba 2 po review — poprawnie rozróżniono rejestry przy wznowieniu pracy nad parserem CSV |
 | 00.03 | Odtworzenie stanu | NOT_STARTED | — |
 | 01.01 | Interpreter, PATH i wersje | NOT_STARTED | — |
 | 01.02 | venv, pip i VS Code | NOT_STARTED | — |
