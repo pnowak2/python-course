@@ -28,7 +28,7 @@ W modułach 01–15 każdą pozycję oddzieloną strzałką omawiamy w osobnej k
 
 **Wymagania wstępne** — 00.
 
-W razie potrzeby uzgodnimy przygotowanie środowiska. PATH, venv i pip omawiamy tylko wtedy, gdy są potrzebne do uruchomienia kodu.
+W 01.01 uzgodnimy konfigurację pytest i sprawdzimy wykrywanie oraz uruchamianie testów pierwszego ćwiczenia w panelu Testing w VS Code (D-010). W razie potrzeby uzgodnimy przygotowanie środowiska. PATH, venv i pip omawiamy tylko wtedy, gdy są potrzebne do uruchomienia kodu.
 
 - 01.01 — Interpreter i skrypt
   - Lekcje — Rola interpretera → wykonanie pliku .py

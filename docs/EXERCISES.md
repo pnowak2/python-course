@@ -2,6 +2,8 @@
 
 EX oznacza ćwiczenie, T test wiedzy. Po prefiksie występują numer podmodułu i numer zadania w jego obrębie. Opisy zawiera [program](COURSE_PLAN.md). Statusy to PLANNED, IN_PROGRESS, IN_REVIEW, NEEDS_REVISION i PASSED. Dla każdej kolejnej próby dopisz wpis w historii.
 
+Przy próbie programistycznej zapisz ścieżki do rozwiązania i testów oraz wynik pytest lub informację o braku uruchomienia. Status PASSED wymaga również review i sprawdzenia zrozumienia (D-010).
+
 | ID | Moduł | Status | Wynik |
 |---|---|---|---|
 | EX-00.02-01 | Course Management | PASSED | Próba 2 — poprawnie |

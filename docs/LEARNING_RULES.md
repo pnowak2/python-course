@@ -1,5 +1,9 @@
 # Zasady nauki
 
+## Ćwiczenia z pytest (D-010)
+
+Od pierwszych zadań programistycznych mentor przygotowuje szkielet bez rozwiązania i osobny plik `test_*.py` z testami pytest, w tym przypadkiem brzegowym. Zachowuje istniejący kod ucznia. Uczeń samodzielnie implementuje rozwiązanie i uruchamia testy w panelu Testing w VS Code bez wpisywania poleceń. Po zgłoszeniu gotowości mentor czyta pliki projektu, sprawdza wyniki, przeprowadza code review i weryfikuje zrozumienie. Pisanie testów omawiamy szczegółowo w module 13.
+
 ## Jeden krok sesji
 
 1. Sprawdź wymagania wstępne i ustal jeden obserwowalny rezultat. Poproś o przewidywanie wyniku lub zachowania programu.

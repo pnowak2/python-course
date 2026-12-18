@@ -11,3 +11,4 @@
 | 2026-12-19 | D-007 | Priorytetem jest pełne omówienie mechanizmów języka, w tym `*args` i `**kwargs`. Rozszerzenie nauki bibliotek może poczekać. | Uczeń chce uniknąć luk w znajomości samego Pythona. |
 | 2026-12-19 | D-008 | Rozszerzamy lekcje i ćwiczenia według porównania z [ZTM](https://www.udemy.com/course/complete-python-developer-zero-to-mastery/). Pomijamy dodatki z punktu 4 porównania, zachowując istniejący zakres, w tym CSV. | Uczeń chce szczegółowo przećwiczyć język bez dokładania ścieżek specjalistycznych. |
 | 2026-12-19 | D-009 | Pomijamy REPL i wybór IDE. Narzędzia omawiamy w miarę potrzeb. | Uczeń chce od początku skupić się na języku i wykonywaniu kodu. |
+| 2026-12-19 | D-010 | Mentor przygotowuje testy pytest od pierwszych ćwiczeń programistycznych. Uczeń uruchamia je w panelu Testing w VS Code przed review. | Uczeń chce samodzielnie sprawdzać kod bez wpisywania poleceń i bez poznawania rozwiązania. |
