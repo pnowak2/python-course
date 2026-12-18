@@ -4,6 +4,8 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 
 **Cel kursu** — samodzielnie czytać, pisać, testować i rozwijać kod w różnych projektach w Pythonie. Przykłady z elektroniki i embedded przeplatamy zadaniami z innych dziedzin. Sprawdzamy, czy uczeń potrafi zastosować poznany mechanizm w nowym kontekście.
 
+W modułach 01–15 każdą pozycję oddzieloną strzałką omawiamy w osobnej krótkiej lekcji. Po każdej uczeń przewiduje wynik nowego przykładu i uzasadnia odpowiedź. Przed zamknięciem podmodułu sprawdzamy wszystkie przypisane ćwiczenia. Test modułu obejmuje też samodzielne zastosowanie poznanych mechanizmów na nowych danych.
+
 ## 00 — Course Management
 
 **Cel** — zapewnić ciągłość nauki między agentami.  
@@ -20,21 +22,35 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Weryfikacja T-00.03-01** — Co rozstrzyga rozbieżność między rozmową a zapisem postępów?  
 **Podsumowanie** — rola każdego rejestru.
 
-## 01 — Environment & Tooling
+## 01 — Running Python
 
-**Cel** — odtwarzać środowisko na macOS.  
+**Cel** — uruchomić skrypt Python 3 i wyjaśnić jego zachowanie.
+
 **Wymagania wstępne** — 00.
 
-- 01.01 — Interpreter, PATH i wersje
-- 01.02 — venv, pip i VS Code
-- 01.03 — Diagnostyka środowiska
+W razie potrzeby uzgodnimy przygotowanie środowiska. PATH, venv i pip omawiamy tylko wtedy, gdy są potrzebne do uruchomienia kodu.
 
-**Teoria** — Aktywacja venv zmienia sposób wyszukiwania poleceń w powłoce. Edytor może niezależnie wybrać interpreter.  
-**Przykład** — różne interpretery w terminalu i edytorze.  
-**Ćwiczenie EX-01.02-01** — porównaj ścieżki interpreterów projektu.  
-**Kryterium ukończenia** — terminal i debugger używają wybranego środowiska.  
-**Weryfikacja T-01.03-01** — Jak ustalisz, do którego środowiska trafił pakiet?  
-**Podsumowanie** — powiązanie narzędzi z interpreterem.
+- 01.01 — Interpreter i skrypt
+  - Lekcje — Rola interpretera → wykonanie pliku .py
+  - **EX-01.01-01** — Uruchom skrypt z powitaniem. Zmień tekst i przewidź wynik ponownego uruchomienia.
+- 01.02 — Instrukcje i kolejność wykonania
+  - Lekcje — Wywołanie print() → kolejność instrukcji → komentarze
+  - **EX-01.02-02** — Zakomentuj środkowe z trzech wywołań print(). Przewidź i sprawdź wynik.
+- 01.03 — Błędy składni i wykonania
+  - Lekcje — SyntaxError → wyjątek podczas wykonania → odczyt numeru linii i komunikatu
+  - **EX-01.03-01** — W dwóch skryptach między powitaniem a pożegnaniem umieść kolejno niedomknięty nawias i dzielenie przez zero. Przewidź, które komunikaty wypisze każdy skrypt, i sprawdź wynik.
+
+**Teoria** — Python sprawdza składnię całego skryptu przed wykonaniem pierwszej instrukcji. Nieobsłużony wyjątek w trakcie wykonania przerywa dalsze wykonywanie skryptu.
+
+**Przykład** — dwa wywołania print() wypisujące początek i koniec pomiaru.
+
+**Ćwiczenie EX-01.02-01** — Zamień kolejność dwóch wywołań print() i wyjaśnij zmianę wyniku.
+
+**Kryterium ukończenia** — uczeń przewiduje kolejność komunikatów i odróżnia błąd składni od wyjątku podczas wykonania.
+
+**Weryfikacja T-01.03-01** — Czy poprawna pierwsza instrukcja wykona się, jeśli ostatnia ma błąd składni? Dlaczego?
+
+**Podsumowanie** — od kodu źródłowego do wyniku lub komunikatu błędu.
 
 ## 02 — Python Fundamentals
 
@@ -42,8 +58,16 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 01.
 
 - 02.01 — Nazwy, obiekty i dynamic typing
+  - Lekcje — Wcięcia i komentarze → expressions a statements → nazwy i przypisania → typy obiektów, type i isinstance → None i NoneType → print i input
+  - **EX-02.01-01** — Prześledź typ wartości przed konwersją i po niej. Odróżnij brak wartości od zera.
 - 02.02 — Liczby, tekst, mutability i operatory
+  - Lekcje — int, float, complex i bool → konwersje i funkcje matematyczne → priorytet operatorów i += → bin, oct, hex i operacje bitowe → tekst, indeksy i konkatenacja → escape sequences i raw strings → funkcje a metody tekstowe → str, repr i f-strings ze specyfikacją formatu
+  - **EX-02.02-02** — Zbuduj konwerter temperatur z wejściem tekstowym. Sprawdź temperaturę ujemną i format do jednego miejsca po przecinku.
 - 02.03 — Identity a equality
+  - Lekcje — is a == → mutacja a ponowne przypisanie → += dla list i krotek → kopie płytkie i głębokie po wprowadzeniu kolekcji
+  - **EX-02.03-01** — Przewidź, które nazwy pokażą zmianę po += dla listy i krotki. Zweryfikuj oba wyniki.
+
+Przećwiczymy też przypisanie wielokrotne, unpacking z gwiazdką, współdzielenie obiektów oraz różnicę między kopią płytką i głęboką.
 
 **Teoria** — Przypisanie wiąże nazwę z obiektem. Kilka nazw może wskazywać ten sam obiekt.  
 **Przykład** — dwie nazwy jednej listy w Pythonie i JS.  
@@ -58,8 +82,16 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 02.
 
 - 03.01 — Truthiness i short-circuit
+  - Lekcje — Wcięcia bloków → porównania łańcuchowe → and, or, not → warunki i wyrażenie warunkowe
+  - **EX-03.01-01** — Zaprojektuj wybór wartości domyślnej, który zachowa 0 i zastąpi None.
 - 03.02 — for, while, range i break
+  - Lekcje — Iteracja po tekście i kolekcjach → range i enumerate → while → break, continue i pass
+  - **EX-03.02-02** — Narysuj wzór znakami w terminalu z kolejnych wierszy zer i jedynek. Obsłuż pusty wiersz.
 - 03.03 — Loop else i match
+  - Lekcje — Zakończenie pętli → przypisanie w wyrażeniu → match, wzorce i guards
+  - **EX-03.03-01** — Rozpoznaj polecenie start lub stop, odrzuć nieznane polecenie i zgłoś brak dopasowania po przeszukaniu wejścia.
+
+Uwzględnimy if/elif/else, wyrażenia warunkowe, :=, continue, pass, wzorce i guards oraz wbudowane enumerate, zip, any i all.
 
 **Teoria** — Pętla for pobiera elementy z iteratora. Sposób zakończenia pętli decyduje o wykonaniu else.  
 **Przykład** — zerowy odczyt a brak danych.  
@@ -74,8 +106,14 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 03.
 
 - 04.01 — Listy, krotki i slicing
+  - Lekcje — Metody list i krotek → slicing z krokiem → unpacking → zagnieżdżone listy i macierze → współdzielenie wierszy → sorted, sort i key
+  - **EX-04.01-01** — Utwórz macierz miejsc w sali. Rezerwacja jednego miejsca ma zmienić tylko jeden wiersz.
 - 04.02 — dict, set i hashing
+  - Lekcje — Klucze i kolejność wstawiania → metody i widoki dict → metody i algebra zbiorów → frozenset → hashability
+  - **EX-04.02-02** — Zlicz powtórzenia nazw w kolejności pierwszego wystąpienia. Sprawdź pustą listę.
 - 04.03 — Comprehensions i koszt operacji
+  - Lekcje — List, set i dict comprehensions → filtrowanie i zagnieżdżanie → generator expressions → koszt pamięci i czasu
+  - **EX-04.03-01** — Zbuduj indeks produktów i zbiór kategorii. Uzasadnij zachowanie przy powtórzonym kluczu.
 
 **Teoria** — Wyszukiwanie w dict wykorzystuje hash i porównanie kluczy. Równe klucze muszą mieć równy hash.  
 **Przykład** — indeks urządzeń według ID.  
@@ -90,8 +128,16 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 04.
 
 - 05.01 — Parametry i wartości domyślne
+  - Lekcje — def i docstrings → parametry a argumenty → return, domyślne None i wiele wyników → argumenty pozycyjne i nazwane → wartości domyślne → / i * → `*args` → `**kwargs` → unpacking i forwarding
+  - **EX-05.01-01** — Zbuduj funkcję przekazującą argumenty do wskazanej funkcji. Sprawdź brak argumentów dodatkowych, kilka nazwanych i podwójne przypisanie parametru.
 - 05.02 — LEGB, closures i nonlocal
+  - Lekcje — LEGB → global i nonlocal → closures → late binding → rekurencja i warunek końca
+  - **EX-05.02-02** — Utwórz trzy funkcje w pętli. Każda ma pamiętać inny mnożnik także po zakończeniu pętli.
 - 05.03 — Funkcje wyższego rzędu
+  - Lekcje — First-class functions → pure functions i skutki uboczne → kompozycja → lambda → map, filter, zip i functools.reduce → porównanie z comprehensions
+  - **EX-05.03-01** — Policz sumę prawidłowych pozycji koszyka dwoma sposobami bez zmiany wejścia. Uwzględnij pusty koszyk.
+
+W 05.01 osobno przećwiczymy argumenty pozycyjne i nazwane, ograniczenia / i *, zbieranie argumentów przez `*args` i `**kwargs` oraz rozpakowywanie `*iterable` i `**mapping` przy wywołaniu. Uwzględnimy brakujące i powtórzone argumenty oraz mutowalne wartości domyślne. W 05.02–05.03 omówimy też global, rekurencję, lambda, map i filter.
 
 **Teoria** — Wyrażenia domyślne są obliczane podczas definiowania funkcji. Domknięcie może odczytywać zmienną z otaczającego zakresu podczas wywołania.  
 **Przykład** — wiązanie zmiennej pętli w Pythonie i JS.  
@@ -106,8 +152,16 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 05.
 
 - 06.01 — Klasy, instancje i self
+  - Lekcje — Klasa i instancja → `__new__` i `__init__` → funkcja a metoda związana z instancją → self → atrybuty klasy i instancji → classmethod i staticmethod
+  - **EX-06.01-01** — Zbuduj klasę z alternatywnym konstruktorem. Sprawdź niezależność stanu dwóch obiektów.
 - 06.02 — dataclass, properties i kompozycja
+  - Lekcje — Enkapsulacja i abstrakcja → publiczne API, _name i name mangling dla __name → property → dataclass i kompozycja
+  - **EX-06.02-02** — Zaprojektuj licznik z właściwością tylko do odczytu. Wyjaśnij, co faktycznie ogranicza dostęp.
 - 06.03 — Dziedziczenie, super i MRO
+  - Lekcje — Dziedziczenie i overriding → polimorfizm → duck typing i ABC → dziedziczenie wielokrotne, mixins, super i MRO
+  - **EX-06.03-01** — Przewidź kolejność wywołań w hierarchii diamentowej i sprawdź, czy wspólna metoda wykonała się raz.
+
+Uwzględnimy atrybuty klasy i instancji, staticmethod, classmethod, duck typing, klasy abstrakcyjne i mixins.
 
 **Teoria** — Metody wiążą funkcję z instancją. Kolejność wyszukiwania atrybutów zależy między innymi od rodzaju deskryptora.  
 **Przykład** — czujnik z wymiennym źródłem danych.  
@@ -122,8 +176,12 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 06.
 
 - 07.01 — Data model, deskryptory i lookup
+  - Lekcje — Introspekcja → metody specjalne i przeciążanie operatorów → deskryptory i lookup → __slots__ → metaklasy
+  - **EX-07.01-01** — Rozszerz zachowanie listy lub własnej kolekcji przez metodę specjalną. Sprawdź pustą kolekcję.
 - 07.02 — CPython, bytecode i dis
 - 07.03 — Reference counting, cykle i GC
+
+W ramach data model omówimy metody specjalne, przeciążanie operatorów, `__slots__`, introspekcję, dynamiczny dostęp do atrybutów i metaklasy.
 
 **Teoria** — Bytecode CPython może się zmieniać między wersjami. Obserwacja instrukcji wymaga podania wersji interpretera.  
 **Przykład** — odczyt `@property` w Pythonie i wywołanie gettera przy odczycie właściwości w TypeScript.\
@@ -138,8 +196,14 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 07.
 
 - 08.01 — Iterable, iterator i generator
+  - Lekcje — iter i next → StopIteration → własny iterator → porównanie z generatorem
+  - **EX-08.01-01** — Zaimplementuj odliczanie. Sprawdź zero i kolejne wywołanie po wyczerpaniu.
 - 08.02 — yield i delegacja iteracji
+  - Lekcje — yield i stan generatora → yield from → send, throw i close → pomiar zużycia pamięci
+  - **EX-08.02-02** — Wygeneruj pierwsze n liczb Fibonacciego. Porównaj pamięć przy iteracji i materializacji listy.
 - 08.03 — Dekoratory i context managers
+  - Lekcje — Opakowanie funkcji → functools.wraps → dekoratory z argumentami i kolejność → with, `__enter__` i `__exit__`
+  - **EX-08.03-01** — Zbuduj dekorator zliczający wywołania. Zachowaj wynik, nazwę i obsługę argumentów nazwanych.
 
 **Teoria** — Generator zachowuje stan między wznowieniami. Konsument decyduje, kiedy pobrać kolejną wartość.  
 **Przykład** — strumień próbek z pliku.  
@@ -154,8 +218,12 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 08.
 
 - 09.01 — Importy, sys.path i cache
+  - Lekcje — Moduł a pakiet → importy bezwzględne i względne → biblioteka standardowa a zależność zewnętrzna → cache
+  - **EX-09.01-01** — Wyjaśnij, czemu lokalny plik o nazwie modułu standardowego może zmienić wynik importu.
 - 09.02 — Układ src i pyproject.toml
 - 09.03 — Publiczne API i uruchamianie modułów
+  - Lekcje — `__name__` i `__main__` → python -m → argumenty CLI
+  - **EX-09.03-01** — Przygotuj moduł z trybem pomocy. Sam import ma pozostać bez efektów ubocznych.
 
 **Teoria** — Import może uruchomić kod modułu. Kolejne importy zwykle korzystają z obiektu zapisanego w sys.modules.  
 **Przykład** — import biblioteki a start CLI.  
@@ -172,6 +240,8 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 - 10.01 — Hierarchia wyjątków i EAFP
 - 10.02 — try, except, else i finally
 - 10.03 — Chaining i wyjątki domenowe
+  - Lekcje — Własne wyjątki → raise i raise from → assert → ExceptionGroup i except*
+  - **EX-10.03-01** — Opakuj błąd konwersji w wyjątek domenowy. Sprawdź, czy zachował przyczynę.
 
 **Teoria** — Wyjątek propaguje się do pasującego handlera. Łańcuch wyjątków pozwala zachować kontekst awarii.  
 **Przykład** — błąd dekodowania ramki.  
@@ -186,6 +256,8 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 10.
 
 - 11.01 — pathlib, tekst, bytes i kodowanie
+  - Lekcje — Ścieżki względne i bezwzględne → tryby otwarcia, with, read, seek i zapis → kodowanie → bytes, bytearray i memoryview
+  - **EX-11.01-01** — Przepisz tekst z polskimi znakami do nowego pliku. Sprawdź także plik pusty.
 - 11.02 — CSV, JSON i walidacja
 - 11.03 — Strumieniowanie i raportowanie
 
@@ -205,6 +277,8 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 - 12.02 — Generics, Protocol i narrowing
 - 12.03 — Linting, formatowanie i type checking
 
+Typowanie rozszerzymy o TypedDict, TypeVar, Literal, Final, Self, Callable, ParamSpec, TypeGuard, overload, structural typing oraz wariancję typów.
+
 **Teoria** — Adnotacje opisują kontrakt dla narzędzi. Sam interpreter zwykle nie sprawdza zgodności argumentów z adnotacjami.  
 **Przykład** — strukturalny interfejs portu.  
 **Ćwiczenie EX-12.02-01** — opisz typami dwa źródła pomiarów.  
@@ -218,8 +292,12 @@ Uczeń zatwierdził program 2026-12-18 (D-006). Kolejność 00–15. Moduł 99 j
 **Wymagania wstępne** — 12.
 
 - 13.01 — Testy jednostkowe i integracyjne
+  - Lekcje — Przypadki testowe → unittest i asercje → uruchamianie zestawu → porównanie z pytest
+  - **EX-13.01-01** — Napisz test konwertera dla zera i błędnego wejścia. Pokaż, który test wykrywa celową regresję.
 - 13.02 — pytest, fixtures i parametryzacja
 - 13.03 — Breakpointy, traceback i logging
+  - Lekcje — Czytanie traceback → breakpointy i krokowanie → pdb → logging
+  - **EX-13.03-01** — Znajdź pierwszą błędną wartość w pętli i odtwórz problem bez debuggera.
 
 **Teoria** — Powtarzalny test kontroluje wejście i zależności. Debugger pozwala sprawdzić, gdzie stan odbiega od oczekiwań.  
 **Przykład** — błąd na granicy progu alarmu.  
